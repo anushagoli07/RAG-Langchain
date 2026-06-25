@@ -1,0 +1,10 @@
+langchain
+langchain_huggingface
+python-dotenv
+langchain-community
+langchain-huggingface
+sentence-transformers
+langchain-chroma
+OpenAIEmbeddings
+langchain-openai
+langchain-google-genai
